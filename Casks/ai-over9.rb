@@ -1,7 +1,7 @@
 # Homebrew cask for AI Over9 (tap: denygame/homebrew-tap). Updated by scripts/publish-cask.sh after each release.
 cask "ai-over9" do
-  version "0.9.22"
-  sha256 "cdfbd6295594d14bf4d21d6976945cfb61017c425a26cdc85dc5917e2e712fc4"
+  version "0.9.23"
+  sha256 "00c3fe7b7ce64ceb2899f34bb546fdbcd18e4f799d7fa7bd724bfb9515fcc739"
 
   url "https://github.com/denygame/ai-over9/releases/download/v#{version}/AIOver9-#{version}-macos-arm64.dmg"
   name "AI Over9"
